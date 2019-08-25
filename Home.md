@@ -46,7 +46,7 @@ The core code of K-Octopus Designer was developed in 2012-2013. A lot of things 
 
 > $ k-octopus-designer/maven-inst.sh
 
-If do not want to pollute local maven repository you can go Dropbox and download jar file:
+If you do not want to pollute your local maven repository, you can go to Dropbox and download jar file:
 
 https://www.dropbox.com/preview/Octopus-Designer/octopus-designer-0.7.1-jar-with-dependencies.jar
 
