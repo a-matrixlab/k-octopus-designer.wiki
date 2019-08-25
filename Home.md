@@ -36,8 +36,22 @@ It means that you have a parent directory for all projects (ex. octopus) and thr
 * octopus/k-octopus-core;
 * octopus/k-octopus-compute;
 * octopus/k-octopus-repo.
-Go to 
+
+Clone k-octopus-designer repository to octopus directory
+
+> $ git clone https://github.com/a-matrixlab/k-octopus-designer.git
+
 
 The core code of K-Octopus Designer was developed in 2012-2013. A lot of things changed since that time and some libraries are not available on maven repository, or hard to find. To resolve this issue we are providing a script to manually install all such artifacts.
 
-> root@k-octopus-compute:~/octopus/k-octopus-designer# ./maven-inst.sh
+> $ k-octopus-designer/maven-inst.sh
+
+If do not want to pollute local maven repository you can go Dropbox and download jar file:
+
+https://www.dropbox.com/preview/Octopus-Designer/octopus-designer-0.7.1-jar-with-dependencies.jar
+
+## Running K-Octopus Designer
+
+
+
+ 
